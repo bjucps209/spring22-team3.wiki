@@ -1,0 +1,47 @@
+# Project Proposal: Microwave Dungeon!
+
+## Overview
+After spending a nice long night lounging in the cooler, someone takes you out and places you in a strange chamber. You hear a few beeps and then a humming noise. Next you begin to see some scary looking waves approaching you! Out of concern for your safety, you decide to avoid them and retaliate! Will you be able to make it out alive from the microwave dungeon? Genre: Rogue-like survival
+
+Good luck, have fun!
+Don't get waved...
+
+## Game Details
+### Game Play
+
+On opening the game, the story is presented along with a host of microwavable food themed characters to choose from. Next the player appears in a room in the microwave, and the fun begins.
+Each room in the dungeon will have a varied number and types of enemy "waves", and of varying difficulty based on the player's selected difficulty. The objective of the game is to get to the end of the dungeon without dying.
+
+### Controls
+WASD as basic movement keys (up, left, down, right respectively). Shift triggers an evade movement where your character will dash forward avoiding any danger in your path. Left clicking will have your character shoot projectiles towards wherever the cursor is. Shooting initially has a cooldown of 1 second. 
+
+### Power ups
+At the end of each wave/level, they player may chose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the players fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
+
+### Characters
+Each character has a unique ability:
+Hot Pocket: Evade (Dash forward with temporary damage immunity: 5s cooldown)
+Instant Ramen: Magic missiles (Homing projectiles: 10s cooldown)
+Mac & Cheese: Rail gun (Powerful beam that destroys everything in its path: 40s cooldown)
+Left-over Pizza: Pepperoni shield (A shield that repels projectiles: lasts 6 seconds w/ 20s cooldown)
+
+
+## Levels
+
+### Difficulty
+Difficulty: 
+
+Easy: Low temperature: fewer enemies with lower health, player attacks have increased damage, more player health
+
+Medium: Medium heat: a few more enemies with higher damaging attacks and increased health, player health decreased
+
+Hard: HIGH heat: Lots of enemies with high damage, and greater health.
+
+Extra Hard: Nuclear mode: A lot of enemies with high damage, high health, and the player has a significant health decrease.
+
+## Technical Aspects
+This game will be capable of running on a Windows 10 or Windows 11 system. This game will use a GUI to create a title screen that will allow the user to: start the game, select a difficulty, open a screen to show the user how to play, open an about screen, and quit the game.
+
+## Level Designer
+The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles (which can be dragged and dropped), adjust the enemy count using a slider, and adjust the enemy spawn rate with a slider.
+
