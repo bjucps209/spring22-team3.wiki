@@ -87,6 +87,7 @@ The level designer will be in the layout of a pane, with controls beside it. The
 ### Extra Credit
 * Easter eggs
 * Unlockable weapons
+* Tutorial level
 * Secret Level
 * Secret Weapons
 
