@@ -1,7 +1,7 @@
 # Project Proposal: Microwave Dungeon!
 
 ## Overview
-After spending a nice long night lounging in the cooler, someone takes you out and places you in a strange chamber. You hear a few beeps and then a humming noise. Next you begin to see some scary looking waves approaching you! Out of concern for your safety, you decide to avoid them and retaliate! Will you be able to make it out alive from the microwave dungeon? Genre: Rogue-like survival
+After spending a nice long night chilling in the cooler, someone takes you out and places you in a strange chamber. You hear a few beeps and then a humming noise. Next you begin to see some scary looking waves approaching you! Out of concern for your safety, you decide to avoid them and retaliate! Will you be able to make it out alive from the microwave dungeon? Genre: Rogue-like survival
 
 Good luck, have fun!
 Don't get waved...
