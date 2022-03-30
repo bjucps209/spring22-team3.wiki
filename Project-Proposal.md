@@ -31,13 +31,13 @@ Left-over Pizza: Pepperoni shield (A shield that repels projectiles: lasts 6 sec
 ### Difficulty
 Difficulty: 
 
-Easy: Low temperature: fewer enemies with lower health, player attacks have increased damage, more player health
+* Easy: Warm it up: fewer enemies with lower health, player attacks have increased damage, more player health
 
-Medium: Medium heat: a few more enemies with higher damaging attacks and increased health, player health decreased
+* Medium: Getting a bit toasty: a few more enemies with higher damaging attacks and increased health, player health decreased
 
-Hard: HIGH heat: Lots of enemies with high damage, and greater health.
+* Hard: Now we're cooking: Lots of enemies with high damage, and greater health.
 
-Extra Hard: Nuclear mode: A lot of enemies with high damage, high health, and the player has a significant health decrease.
+* Extra Hard: NUKE IT: A lot of enemies with high damage, high health, and the player has a significant health decrease.
 
 ## Technical Aspects
 This game will be capable of running on a Windows 10 or Windows 11 system. This game will use a GUI to create a title screen that will allow the user to: start the game, select a difficulty, open a screen to show the user how to play, open an about screen, and quit the game.
