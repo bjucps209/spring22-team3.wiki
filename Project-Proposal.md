@@ -20,10 +20,10 @@ At the end of each wave/level, they player may chose one of the following poweru
 
 ### Characters
 Each character has a unique ability:
-Hot Pocket: Evade (Dash forward with temporary damage immunity: 5s cooldown)
-Instant Ramen: Magic missiles (Homing projectiles: 10s cooldown)
-Mac & Cheese: Rail gun (Powerful beam that destroys everything in its path: 40s cooldown)
-Left-over Pizza: Pepperoni shield (A shield that repels projectiles: lasts 6 seconds w/ 20s cooldown)
+** Hot Pocket: Evade (Dash forward with temporary damage immunity: 5s cooldown)
+** Instant Ramen: Magic missiles (Homing projectiles: 10s cooldown)
+** Mac & Cheese: Rail gun (Powerful beam that destroys everything in its path: 40s cooldown)
+** Left-over Pizza: Pepperoni shield (A shield that repels projectiles: lasts 6 seconds w/ 20s cooldown)
 
 
 ## Levels
