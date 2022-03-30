@@ -36,13 +36,13 @@ Each character has a unique ability:
 
 ### Difficulty
 
-* Easy: Warm it up: fewer enemies with lower health, player attacks have increased damage, more player health
+* Warm it up! (Easy difficulty): fewer enemies with lower health, player attacks have increased damage, more player health
 
-* Medium: Getting a bit toasty: a few more enemies with higher damaging attacks and increased health, player health decreased
+* Getting a bit toasty! (Medium difficulty): a few more enemies with higher damaging attacks and increased health, player health decreased
 
-* Hard: Now we're cooking: Lots of enemies with high damage, and greater health.
+* Now we're cookin'! (Hard difficulty): Lots of enemies with high damage, and greater health.
 
-* Extra Hard: NUKE IT: A lot of enemies with high damage, high health, and the player has a significant health decrease.
+* NUKE IT (Hardest difficulty): A lot of enemies with high damage, high health, and the player has a significant health decrease.
 
 ### Playable levels
 There will be multiple rooms for the player to get through, once the player finds the staircase in one of the rooms, the player can advance to the next level.
