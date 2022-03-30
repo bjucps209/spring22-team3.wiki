@@ -76,6 +76,8 @@ The level designer will be in the layout of a pane, with controls beside it. The
 
 ### A - Level
 * Multiple playable characters
+* Character specific abilities
+* Multiple weapons
 * Enhanced animation (firing weapons, moving characters etc.)
 * Interactive obstacles
 * Power Ups
