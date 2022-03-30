@@ -18,7 +18,7 @@ Each room in the dungeon will have a varied number and types of enemy "waves", a
 WASD as basic movement keys (up, left, down, right respectively). Shift triggers an evade movement where your character will dash forward avoiding any danger in your path. Left clicking will have your character shoot projectiles towards wherever the cursor is. Shooting initially has a cooldown of 1 second. 
 
 ### Power ups
-At the end of each wave/level, they player may chose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the players fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
+At the end of each wave/level, the player may chose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the players fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
 
 ### Characters
 Each character has a unique ability:
@@ -35,7 +35,6 @@ Each character has a unique ability:
 ## Levels
 
 ### Difficulty
-Difficulty: 
 
 * Easy: Warm it up: fewer enemies with lower health, player attacks have increased damage, more player health
 
@@ -66,7 +65,7 @@ The level designer will be in the layout of a pane, with controls beside it. The
 * Tutorial Screen
 * Cheat mode
 * Difficulty levels
-* Multiple levels
+* Multiple playable levels
 * Obstacles
 * Enemies
 * Animation and sound
