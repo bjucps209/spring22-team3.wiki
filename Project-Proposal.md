@@ -6,6 +6,8 @@ After spending a nice long night lounging in the cooler, someone takes you out a
 Good luck, have fun!
 Don't get waved...
 
+***
+
 ## Game Details
 ### Game Play
 
@@ -48,4 +50,39 @@ This game will be capable of running on a Windows 10 or Windows 11 system. This 
 
 ## Level Designer
 The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles (which can be dragged and dropped), adjust the enemy count using a slider, and adjust the enemy spawn rate with a slider.
+
+***
+
+## Sketch
+
+![IMG_6092](https://user-images.githubusercontent.com/89662943/160730215-6bdbea54-1ddd-4751-9810-2184d72b806b.jpg)
+
+***
+
+## Features
+
+### B - Level
+* Title Screen
+* Tutorial Screen
+* Cheat mode
+* Difficulty levels
+* Multiple levels
+* Obstacles
+* Enemies
+* Animation and sound
+* Game Save/Loading capability
+* High Score Screen
+* About Screen
+
+### A - Level
+* Multiple playable characters
+* Enhanced animation (firing weapons, moving characters etc.)
+* Interactive obstacles
+* Power Ups
+
+### Extra Credit
+* Easter eggs
+* Unlockable weapons
+* Secret Level
+* Secret Weapons
 
