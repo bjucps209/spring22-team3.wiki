@@ -21,16 +21,26 @@ WASD as basic movement keys (up, left, down, right respectively). Shift triggers
 At the end of each wave/level, the player may chose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the players fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
 
 ### Characters
-Each character has a unique ability:
+Different Characters include:
 
-* Hot Pocket: Evade (Dash forward with temporary damage immunity: 5s cooldown)
+* Hot Pocket
 
-* Instant Ramen: Magic missiles (Homing projectiles: 10s cooldown)
+* Instant Ramen
 
-* Mac & Cheese: Rail gun (Powerful beam that destroys everything in its path: 40s cooldown)
+* Mac & Cheese
 
-* Left-over Pizza: Pepperoni shield (A shield that repels projectiles: lasts 6 seconds w/ 20s cooldown)
+* Left-over Pizza
 
+### Special abilities
+On starting the game there will be a list of special abilities to choose from:
+
+* Evade (Dash forward with temporary damage immunity: 5s cooldown)
+
+* Magic missiles (Homing projectiles: 10s cooldown)
+
+* Rail gun (Powerful beam that destroys everything in its path: 40s cooldown)
+
+* Pepperoni shield (A shield that repels projectiles: lasts 6 seconds w/ 20s cooldown)
 
 ## Levels
 
@@ -42,7 +52,7 @@ Each character has a unique ability:
 
 * Now we're cookin'! (Hard difficulty): Lots of enemies with high damage, and greater health.
 
-* NUKE IT (Hardest difficulty): A lot of enemies with high damage, high health, and the player has a significant health decrease.
+* NUKE IT! (Hardest difficulty): A lot of enemies with high damage, high health, and the player has a significant health decrease.
 
 ### Playable levels
 There will be multiple rooms for the player to get through, once the player finds the staircase in one of the rooms, the player can advance to the next level.
@@ -70,21 +80,21 @@ The level designer will be in the layout of a pane, with controls beside it. The
 * Difficulty levels
 * Multiple playable levels
 * Obstacles
-* Enemies
-* Animation and sound
-* Game Save/Loading capability
+* One type of enemy
+* Game Save/Loading capability (One save slot only)
 * High Score Screen
 * About Screen
 
 ### A - Level
 * Multiple playable characters
+* Multiple types of enemies
 * Character specific abilities
 * Multiple weapons
-* Enhanced animation (firing weapons, moving characters etc.)
-* Interactive obstacles
+* Animation (firing weapons, moving characters etc.)
 * Power Ups
 
 ### Extra Credit
+* Interactive obstacles
 * Easter eggs
 * Unlockable weapons
 * Tutorial level
