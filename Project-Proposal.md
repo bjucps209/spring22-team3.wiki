@@ -45,7 +45,7 @@ Each character has a unique ability:
 * Extra Hard: NUKE IT: A lot of enemies with high damage, high health, and the player has a significant health decrease.
 
 ### Playable levels
-There will be multiple rooms for the player to get through, once the player finds the staircase, the player can advance to the next room.
+There will be multiple rooms for the player to get through, once the player finds the staircase in one of the rooms, the player can advance to the next level.
 
 ## Technical Aspects
 This game will be capable of running on a Windows 10 or Windows 11 system. This game will use a GUI to create a title screen that will allow the user to: start the game, select a difficulty, open a screen to show the user how to play, open an about screen, and quit the game.
