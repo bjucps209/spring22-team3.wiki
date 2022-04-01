@@ -12,7 +12,7 @@ Don't get waved...
 ### Game Play
 
 On opening the game, the story is presented along with a host of microwavable food themed characters to choose from. Next the player appears in a room in the microwave, and the fun begins.
-Each room in the dungeon will have a varied number and types of enemy "waves", and of varying difficulty based on the player's selected difficulty. The objective of the game is to get to the end of the dungeon without dying.
+Each room in the dungeon will have a varied number and types of enemy "waves", and of varying difficulty based on the player's selected difficulty. The objective of the game is to get to the end of the dungeon without dying. There will be multiple rooms for the player to get through, once the player finds the staircase in one of the rooms, the player can advance to the next level.
 
 ### Controls
 WASD as basic movement keys (up, left, down, right respectively). Shift triggers an evade movement where your character will dash forward avoiding any danger in your path. Left clicking will have your character shoot projectiles towards wherever the cursor is. Shooting initially has a cooldown of 1 second. 
@@ -45,6 +45,16 @@ On starting the game there will be a list of special abilities to choose from:
 
 * Pepperoni shield (A shield that repels projectiles: lasts 6 seconds w/ 20s cooldown)
 
+### Enemies
+There will be a few types of enemies to fend off as you move through the dungeon:
+* Microwaves: Small enemies, low health, moderate speed, low damage, melee or ranged attacks.
+
+* Waves: Moderate size, moderate health, moderate speed, moderate damage, melee or ranged.
+
+* Macro waves: Large size, high health, low movement speed, high damage, melee or ranged.
+
+Over time, depending on the difficulty levels, these enemies will be upgraded with higher stats & attributes
+
 ## Levels
 
 ### Difficulty
@@ -57,14 +67,12 @@ On starting the game there will be a list of special abilities to choose from:
 
 * NUKE IT! (Hardest difficulty): A lot of enemies with high damage, high health, and the player has a significant health decrease.
 
-### Playable levels
-There will be multiple rooms for the player to get through, once the player finds the staircase in one of the rooms, the player can advance to the next level.
 
 ## Technical Aspects
 This game will be capable of running on a Windows 10 or Windows 11 system. This game will use a GUI to create a title screen that will allow the user to: start the game, select a difficulty, open a screen to show the user how to play, open an about screen, and quit the game.
 
 ## Level Designer
-The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles (which can be dragged and dropped), adjust the enemy count using a slider, and adjust the enemy spawn rate with a slider.
+The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles (which can be dragged and dropped), adjust the enemy count using a slider, and adjust the enemy spawn rate with a slider. These player-created levels will be savable and played on their own. On opening the level designer, there will be a premade level already built that can be played or modified. 
 
 ***
 
@@ -85,6 +93,7 @@ The level designer will be in the layout of a pane, with controls beside it. The
 * Difficulty levels
 * Multiple playable levels
 * Obstacles
+* Basic animation (Moving character, moving projectiles, etc.)
 * A single playable character
 * One type of enemy
 * Game Save/Loading capability (One save slot only)
@@ -95,7 +104,7 @@ The level designer will be in the layout of a pane, with controls beside it. The
 * Multiple types of enemies
 * A selection of special abilities
 * Multiple weapons
-* Animation (firing weapons, moving characters etc.)
+* Animation (firing weapons, moving characters, explosions etc.)
 * Power Ups
 
 ### Extra Credit
