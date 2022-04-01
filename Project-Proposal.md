@@ -17,8 +17,8 @@ Each room in the dungeon will have a varied number and types of enemy "waves", a
 ### Controls
 WASD as basic movement keys (up, left, down, right respectively). Shift triggers an evade movement where your character will dash forward avoiding any danger in your path. Left clicking will have your character shoot projectiles towards wherever the cursor is. Shooting initially has a cooldown of 1 second. 
 
-### Saving the game
-At any point in the game the player will be able to save the game and quit. On start up the player will simply click "Load Save" and be able to start where they left off. 
+### Save system
+At any point in the game the player will be able to save the game and quit. On starting the game the player will simply click "Load Save" and be able to start where they left off. 
 
 ### Power ups
 At the end of each wave/level, the player may chose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the players fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
