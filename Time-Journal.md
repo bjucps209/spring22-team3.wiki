@@ -8,7 +8,7 @@ Warning: Failing to stay within these limits will result in project grade penalt
 
 ***
 ## Ethan Wood
-| Date | Action Description | Hours contributed|
+| Date | Contribution Description | Hours contributed|
 | :---|:---|:---|
 | 4/5/2022| Added Pause Window Frame & Save Method Headers| 1|
 
