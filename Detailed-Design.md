@@ -14,12 +14,12 @@
 
 ## Level Builder Design
 
-## Overview
+### Overview
 The Level Builder is going to have the main screen in the middle. 
 
 On all the sides of the screen there will be buttons to add a room in that particular direction.
 The user will be able to place enemies and obstacles in the room that he is currently viewing. He will be able to change speed, health, and damage of the enemy. He will also be able to change the scale of the enemy or obstacle.
-## File Format
+### File Format
 Room 0:1,2,3,4 //top,right,bottom,left what rooms it connects to. If there is no room in that direction the value is -1.
 
 enemy,400,400,100,20,10,1 //enemy,x,y,health,damage,speed,scale
