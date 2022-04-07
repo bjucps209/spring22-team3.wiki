@@ -10,10 +10,6 @@ To implement a saving function, this game will store its data from the level int
 
 - Current Score
 - Time
-### Player
-  - Player Health
-  - Player X Value
-  - Player Y Value
 ### Level
  - Number of Rooms
   - For each Room: 
@@ -30,6 +26,10 @@ To implement a saving function, this game will store its data from the level int
 >>   - Y Value
 >>   - Type
 >>   - Health
+### Player
+  - Player Health
+  - Player X Value
+  - Player Y Value
 
 Note: Each element or value will be separated by an indent.
 
