@@ -53,7 +53,7 @@ He will be able to place enemies and obstacles in the room that he is currently 
 ### File Format
 The level will be stored in a .txt file. The rooms will have an id with a x and y coordinate. 
 ```
-Room 0:0,0 //room id:x and y coordinate
+Room-0-0,0 //room-id-x and y coordinate
 
 enemy,400,400,100,20,10,1 //enemy,x,y,health,damage,speed,scale
 
@@ -61,7 +61,7 @@ obstacle,300,350,20,2//obstacle,x,y,speed,scale
 
 End
 
-Room 1:0,1 //id:0,x:0,y:1 this is above Room 0
+Room-1-0,1 //id:1-x:0,y:1 this is above Room 0
 
 enemy,300,200,30,10,20,2 //loc:(300,200),health:30,damage:10,speed:20,scale:2
 
@@ -75,6 +75,8 @@ End
 [Room.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/room.java)
 
 [entity.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/entity.java)
+
+
 
 
 
