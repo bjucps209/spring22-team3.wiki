@@ -6,6 +6,26 @@
 
 ## Serialization Design
 
+The format that the game will use to save will be as follows:
+- Current Score
+- Player
+-- Player Health
+-- Player X Value
+-- Player Y Value
+- Level
+-- Number of Rooms
+-- For each Room: 
+--- Number of Obstacles
+--- For each Obstacle:
+---- X Value
+---- Y Value
+--- Number of Enemies
+--- For each Enemy:
+---- X Value
+---- Y Value
+---- Type
+---- Health
+
 ***
 
 ## High Scores Design
@@ -17,7 +37,7 @@
 ### Overview
 The Level Builder is going to have the main screen in the middle. 
 
-On all the sides of the screen there will be buttons to add a room in that particular direction.
+On all the sides of the screen, there will be buttons to add a room in that particular direction.
 The user will be able to place enemies and obstacles in the room that he is currently viewing. He will be able to change speed, health, and damage of the enemy. He will also be able to change the scale of the enemy or obstacle.
 ### File Format
 Room 0:1,2,3,4 //top,right,bottom,left what rooms it connects to. If there is no room in that direction the value is -1.
@@ -28,7 +48,7 @@ obstacle,300,350,2//obstacle,x,y,scale
 
 End
 
-Room 1:-1,-1,0,-1 //in this case only bottom is open
+Room 1:-1,-1,0,-1 //in this case only the bottom is open
 
 enemy,300,200,30,10,20,2 //loc:(300,200),health:30,damage:10,speed:20,scale:2
 
