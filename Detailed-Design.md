@@ -18,14 +18,14 @@ To implement a saving function, this game will store its data from the level int
   - For each Room: 
 >    - Number of Obstacles
 >    - For each Obstacle:
->>      - X Value
->>      - Y Value
+>>   - X Value
+>>   - Y Value
 >    - Number of Enemies
 >    - For each Enemy:
->>      - X Value
->>      - Y Value
->>      - Type
->>      - Health
+>>   - X Value
+>>   - Y Value
+>>   - Type
+>>   - Health
 
 Note: Each element or value will be separated by an indent.
 
