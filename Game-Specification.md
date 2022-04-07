@@ -64,6 +64,6 @@ Over time, depending on the difficulty levels, these enemies will be upgraded wi
 This game will be capable of running on a Windows 10 or Windows 11 system. This game will use a GUI to create a title screen that will allow the user to: start the game, select a difficulty, open a screen to show the user how to play, open an about screen, and quit the game.
 
 ## Level Designer
-The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles (which can be dragged and dropped), adjust the enemy count using a slider, and adjust the enemy spawn rate with a slider. These player-created levels will be savable and played on their own. On opening the level designer, there will be a premade level already built that can be played or modified. 
+The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles and enemies (which can be dragged and dropped). These player-created levels will be savable and played on their own. On opening the level designer, there will be a tutorial level already built that shows what is possible. 
 
 ***
