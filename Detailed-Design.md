@@ -13,6 +13,7 @@ To implement a saving function, this game will store its data from the level int
 ### Level
  - Number of Rooms
   - For each Room: 
+>    - Room id
 >    - Room Position X Value
 >    - Room Position Y Value
 >    - Boolean isCurrentRoom
@@ -22,10 +23,12 @@ To implement a saving function, this game will store its data from the level int
 >>   - Y Value
 >    - Number of Enemies
 >    - For each Enemy:
+>>   - Enemy id
 >>   - X Value
 >>   - Y Value
->>   - Type
 >>   - Health
+>>   - Speed
+>>   - Damage
 ### Player
   - Player Health
   - Player X Value
