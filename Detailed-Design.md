@@ -52,7 +52,7 @@ On all the sides of the screen, there will be buttons to add a room in that part
 He will be able to place enemies and obstacles in the room that he is currently viewing. He will be able to change speed, health, and damage of the enemy. He will also be able to change the scale of the enemy or obstacle. He will be able to put stairs in any room to go to the next level.
 ### File Format
 The level will be stored in a .txt file. The rooms will have an id with a x and y coordinate. 
-
+```
 Room 0:0,0 //room id:x and y coordinate
 
 enemy,400,400,100,20,10,1 //enemy,x,y,health,damage,speed,scale
@@ -68,9 +68,12 @@ enemy,300,200,30,10,20,2 //loc:(300,200),health:30,damage:10,speed:20,scale:2
 obstacle,500,250,10,1 //loc:(500,250),speed:0,scale:1. Since speed is 0, this obstacle will be a stationary obstacle.
 
 End
+```
 ### Links to code
 [LevelData.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/LevelData.java)
+
 [Room.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/room.java)
+
 [entity.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/entity.java)
 
 
