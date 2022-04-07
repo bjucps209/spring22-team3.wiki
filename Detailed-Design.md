@@ -6,7 +6,8 @@
 
 ## Serialization Design
 
-The format that the game will use to save will be as follows:
+To implement a saving function, this game will store its data from the level into a text file using the following format:
+
 - Current Score
 ### Player
   - Player Health
@@ -17,14 +18,16 @@ The format that the game will use to save will be as follows:
   - For each Room: 
 >    - Number of Obstacles
 >    - For each Obstacle:
->      - X Value
->      - Y Value
-    - Number of Enemies
-    - For each Enemy:
->      - X Value
->      - Y Value
->      - Type
->      - Health
+>>      - X Value
+>>      - Y Value
+>    - Number of Enemies
+>    - For each Enemy:
+>>      - X Value
+>>      - Y Value
+>>      - Type
+>>      - Health
+
+Note: Each element or value will be separated by an indent.
 
 ***
 
