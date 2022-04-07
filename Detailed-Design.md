@@ -8,6 +8,7 @@
 
 To implement a saving function, this game will store its data from the level into a text file using the following format:
 
+
 - Current Score
 - Time
 ### Player
