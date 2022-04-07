@@ -9,22 +9,22 @@
 The format that the game will use to save will be as follows:
 - Current Score
 - > ### Player
-<  - Player Health
-<  - Player X Value
-<  - Player Y Value
-- < ### Level
-< - Number of Rooms
-<  - For each Room: 
-<<    - Number of Obstacles
-<<    - For each Obstacle:
-<<      - X Value
-<<      - Y Value
-<    - Number of Enemies
-<    - For each Enemy:
-<<      - X Value
-<<      - Y Value
-<<      - Type
-<<      - Health
+>  - Player Health
+>  - Player X Value
+>  - Player Y Value
+- > ### Level
+> - Number of Rooms
+>  - For each Room: 
+>>    - Number of Obstacles
+>>    - For each Obstacle:
+>>      - X Value
+>>      - Y Value
+>    - Number of Enemies
+>    - For each Enemy:
+>>      - X Value
+>>      - Y Value
+>>      - Type
+>>      - Health
 
 ***
 
