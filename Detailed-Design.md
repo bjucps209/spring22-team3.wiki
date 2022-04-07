@@ -8,7 +8,7 @@
 
 The format that the game will use to save will be as follows:
 - Current Score
-- < ### Player
+- > ### Player
 <  - Player Health
 <  - Player X Value
 <  - Player Y Value
