@@ -16,6 +16,9 @@ To implement a saving function, this game will store its data from the level int
 ### Level
  - Number of Rooms
   - For each Room: 
+>    - Room Position X Value
+>    - Room Position Y Value
+>    - Boolean isCurrentRoom
 >    - Number of Obstacles
 >    - For each Obstacle:
 >>   - X Value
