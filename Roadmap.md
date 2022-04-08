@@ -2,6 +2,8 @@
 
 ## Alpha
 
+[] Functional Title Screen
+
 ***
 
 ## Beta
