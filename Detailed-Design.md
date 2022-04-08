@@ -59,17 +59,25 @@ The level will be stored in a .txt file. The rooms will have an id with a x and 
 ```
 Room-0-0,0 //room-id-x and y coordinate
 
-enemy,1,400,400,100,20,10,1 //enemy,id,x,y,health,damage,speed,scale
+enemy,1,400,400,100,20,10,1,0 //enemy,id,x,y,health,damage,speed,scale,roomId
 
-obstacle,2,300,350,20,2//obstacle,id,x,y,speed,scale
+obstacle,2,300,350,0,0,20,2,0//obstacle,id,x,y,health,damage,speed,scale,roomId
 
 End
 
 Room-1-0,1 //id:1-x:0,y:1 this is above Room 0
 
-enemy,1,300,200,30,10,20,2 //id:1,loc:(300,200),health:30,damage:10,speed:20,scale:2
+enemy,1,300,200,30,10,20,2,1 //id:1,loc:(300,200),health:30,damage:10,speed:20,scale:2,roomId:1
 
-obstacle,2,500,250,10,1 //id:2,loc:(500,250),speed:0,scale:1. Since speed is 0, this obstacle will be a stationary obstacle.
+obstacle,2,500,250,0,0,10,1,1 //id:2,loc:(500,250),health:0,damage:0,speed:0,scale:1,roomId:1. Since speed is 0, this obstacle will be a stationary obstacle. Damage and health are also 0 since it is an obstacle
+
+start,3,300,400,0,0,0,0,1 //id:3,loc(300,400),roomId:1,only the location, entityId, and roomId apply. 
+
+End
+
+Room-2-0,2 //id:2-x:0,y:2 this is above Room 1
+
+staircase,1,300,400,0,0,0,0,2 //id:1,loc(300,400),roomId:2,only the location, entityId, and roomId apply. 
 
 End
 ```
