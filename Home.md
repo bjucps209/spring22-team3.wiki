@@ -1,4 +1,7 @@
 # Welcome to the spring22-team3 wiki!
+
+***
+
 ## Wiki Links:
 
 [Project Proposal](https://github.com/bjucps209/spring22-team3/wiki/Project-Proposal) <br>
