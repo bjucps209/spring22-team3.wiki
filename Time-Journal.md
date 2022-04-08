@@ -5,6 +5,11 @@ Warning: Failing to stay within these limits will result in project grade penalt
 
 ***
 ## Edward Taylor
+| Date | Contribution Description | Hours contributed|
+| :---|:---|:---|
+| 4/5/2022| Added core game classes + instance variables| 1|
+| 4/6/2022| Drew characters + drew UML diagram | 2|
+| 4/8/2022| Drew room + title screen + finished diagram| 2|
 
 ***
 ## Ethan Wood
