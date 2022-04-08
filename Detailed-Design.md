@@ -55,17 +55,17 @@ The level will be stored in a .txt file. The rooms will have an id with a x and 
 ```
 Room-0-0,0 //room-id-x and y coordinate
 
-enemy,400,400,100,20,10,1 //enemy,x,y,health,damage,speed,scale
+enemy,1,400,400,100,20,10,1 //enemy,id,x,y,health,damage,speed,scale
 
-obstacle,300,350,20,2//obstacle,x,y,speed,scale
+obstacle,2,300,350,20,2//obstacle,id,x,y,speed,scale
 
 End
 
 Room-1-0,1 //id:1-x:0,y:1 this is above Room 0
 
-enemy,300,200,30,10,20,2 //loc:(300,200),health:30,damage:10,speed:20,scale:2
+enemy,1,300,200,30,10,20,2 //id:1,loc:(300,200),health:30,damage:10,speed:20,scale:2
 
-obstacle,500,250,10,1 //loc:(500,250),speed:0,scale:1. Since speed is 0, this obstacle will be a stationary obstacle.
+obstacle,2,500,250,10,1 //id:2,loc:(500,250),speed:0,scale:1. Since speed is 0, this obstacle will be a stationary obstacle.
 
 End
 ```
