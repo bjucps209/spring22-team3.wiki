@@ -12,8 +12,9 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | :---|:---|:---|
 | 4/5/2022| Added Pause Window Frame & Save Method Headers| 1|
 | 4/6/2022| Completed rough documentation for Serialization Design| 0.5|
+| 4/7/2022| Worked on and finished RoadMap | 1|
 
-Total Hours: 1.5
+Total Hours: 2.5
 
 ***
 ## David Hayes
