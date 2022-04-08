@@ -2,7 +2,7 @@
 
 ## Alpha
 
-[ ] Functional Title Screen
+- [ ] Functional Title Screen
 
 ***
 
