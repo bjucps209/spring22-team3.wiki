@@ -16,7 +16,6 @@ To implement a saving function, this game will store its data from the level int
 >    - Room id
 >    - Room Position X Value
 >    - Room Position Y Value
->    - Boolean isCurrentRoom
 >    - Number of Obstacles
 >    - For each Obstacle:
 >>   - X Value
@@ -33,6 +32,7 @@ To implement a saving function, this game will store its data from the level int
   - Player Health
   - Player X Value
   - Player Y Value
+  - Player Room Coordinate
 
 Note: Each element or value will be separated by an indent.
 
