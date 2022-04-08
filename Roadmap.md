@@ -1,5 +1,11 @@
 # Microwave Dungeon Roadmap
 
+## Team Roles
+* Edward Taylor - Core Gameplay
+* Ryan Kuhn - Level Builder
+* Ethan Wood - Serialization
+* Daniel Hayes - Auxiliary Screens
+
 ## Alpha
 
 - [ ] Functional Title Screen
