@@ -21,8 +21,8 @@ NinjaNurse2004|500
 
 ## Links
 ### High Score
-* [Scores File]
-* [ScoreList File]
+- [Scores File](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/Scores.java)
+- [ScoreList File](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/ScoreList.java)
 
 ### Unit Tests
-* [ScoreTest]
+- [ScoreTest](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/ScoresTest.java)
