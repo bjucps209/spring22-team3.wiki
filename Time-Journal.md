@@ -10,7 +10,7 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/5/2022| Added core game classes + instance variables| 1|
 | 4/6/2022| Drew characters + drew UML diagram | 2|
 | 4/7/2022| Drew room & title screen + found music| 2|
-| 4/8/2022| Finished core code + finished UML diagram | 3|
+| 4/8/2022| Finished core code + finished UML diagram + drew enemies | 5|
 
 ***
 ## Ethan Wood
