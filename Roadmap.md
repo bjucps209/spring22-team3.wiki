@@ -1,13 +1,5 @@
 # Microwave Dungeon Roadmap
 
-## Team Roles
-* Edward Taylor - Core Gameplay
-* Ryan Kuhn - Level Builder
-* Ethan Wood - Serialization
-* Daniel Hayes - Auxiliary Screens
-
-***
-
 ## Alpha
 
 | Feature Type | Feature Name | Status |
@@ -49,5 +41,13 @@
 | Optional | Easter Eggs (Secret Level?) | Not Started |
 | Optional | Unlockable Weapons | Not Started |
 | Optional | Fancier Animations | Not Started |
+
+***
+
+## Team Roles
+* Edward Taylor - Core Gameplay
+* Ryan Kuhn - Level Builder
+* Ethan Wood - Serialization
+* Daniel Hayes - Auxiliary Screens
 
 ***
