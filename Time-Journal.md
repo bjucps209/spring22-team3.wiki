@@ -36,7 +36,7 @@ Total Hours: 5
 ## Ryan Kuhn
 | Date | Contribution Description | Hours contributed|
 | :---|:---|:---|
-| 4/4/2022| Began writing the documentation for level builder file format| .5|
+| 4/4/2022| Began writing the documentation for level builder file format| 0.5|
 | 4/5/2022| Began typing a room class | 0.5 |
 | 4/6/2022| Started typing a LevelData class| 0.5|
 | 4/7/2022| Continued the LevelData class| 3.5|
