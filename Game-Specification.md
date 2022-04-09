@@ -17,7 +17,7 @@ At any point in the game, the player will be able to save the game and quit. Thi
 At the end of each wave/level, the player may choose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the player's fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
 
 ### Cheats
-Outside of the Pane in the bottom-right corner, there will be an invisible button that when clicked will enable invisibility. With this in effect, the player will have infinite health.
+Outside of the Pane in the bottom-right corner, there will be an invisible button that when clicked will enable invincibility. With this in effect, the player will have infinite health.
 
 ### Characters
 
