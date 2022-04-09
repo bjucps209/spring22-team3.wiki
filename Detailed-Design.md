@@ -40,9 +40,9 @@ When the game saves, each object(i.e. enemy) will have its own save method that 
 
 When the game is loaded, the load function will read each individual line by using the readInt/readUTF methods. Using each line, the load method will build the level starting with each room and its enemies. 
 
-[Sample Save File]{}
+[Sample Save File]()
 
-[Basic Serialization Unit Test]{https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/SerializationUnitTest.java}
+[Basic Serialization Unit Test](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/SerializationUnitTest.java)
 
 ***
 
