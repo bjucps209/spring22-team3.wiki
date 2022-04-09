@@ -34,8 +34,10 @@ Total Hours: 4
 | 4/5/2022| Began typing a room class | .5 |
 | 4/6/2022| Started typing a LevelData class| .5|
 | 4/7/2022| Continued the LevelData class| 3.5|
+| 4/8/2022| Meeting over model classes| .5|
+| 4/8/2022| Worked on LevelData class and started working on the Level Builder application| 3.5|
 
-Total Hours: 5
+Total Hours: 9
 
 ***
 
