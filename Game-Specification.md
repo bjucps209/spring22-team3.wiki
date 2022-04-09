@@ -75,19 +75,21 @@ The level designer will be in the layout of a pane, with controls beside it. The
 
 ## Assets
 
-Title Screen
+### Title Screen
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/title3.gif)
 
-Characters
+### Characters
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/Legendary%20hotpocket.png)
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pizza.png)
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pixil-frame-0%20(3).png)
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pixil-frame-0%20(4).png)
 
+### Backround/Obstacle/Staircase
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/room.png)
+![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pixil-frame-0%20(2).png)
+![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/staircase.png)
 
-
-
+### Sound
 [Sound Assets](https://github.com/bjucps209/spring22-team3/tree/main/microwaveDungeon/src/audio)
 
 ***
