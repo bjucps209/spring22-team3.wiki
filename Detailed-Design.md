@@ -91,6 +91,12 @@ End
 [Room.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/room.java)
 
 [entity.java](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/entity.java)
+### Design Review
+4/8/2022 - 11:50-12:20 PM Mr. Taylor
+Revisions
+- Load the room using the x and y coordinate (partially complete)
+
+
 
 
 
