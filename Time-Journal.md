@@ -24,7 +24,13 @@ Warning: Failing to stay within these limits will result in project grade penalt
 Total Hours: 7
 
 ***
-## David Hayes
+## David John Hayes
+| Date | Contribution Description | Hours contributed|
+| :---|:---|:---|
+| 4/7/2022| Added High Score page on wiki and started writing code for high scores| 0.5|
+| 4/8/2022| Added high score code design and unit testing| 4.5|
+
+Total Hours: 5
 
 ***
 ## Ryan Kuhn
