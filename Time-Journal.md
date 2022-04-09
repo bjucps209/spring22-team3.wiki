@@ -10,7 +10,7 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/5/2022| Added core game classes + instance variables| 1|
 | 4/6/2022| Drew characters + drew UML diagram | 2|
 | 4/7/2022| Drew room & title screen + found music| 2|
-| 4/8/2022| Finished core code + finished UML diagram| 3|
+| 4/8/2022| Finished core code + finished UML diagram | 3|
 
 ***
 ## Ethan Wood
@@ -19,9 +19,9 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/5/2022| Added Pause Window Frame & Save Method Headers| 1|
 | 4/6/2022| Completed rough documentation for Serialization Design| 0.5|
 | 4/7/2022| Worked on and finished RoadMap and updated Serialization | 1.5|
-| 4/8/2022| Updated RoadMap, Homepage, and Serialization Design | 1|
+| 4/8/2022| Updated RoadMap, Homepage, Serialization Design, Game spec, and created unit test | 3.5|
 
-Total Hours: 4
+Total Hours: 6.5
 
 ***
 ## David Hayes
