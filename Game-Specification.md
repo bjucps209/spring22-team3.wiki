@@ -3,19 +3,24 @@
 ## Game Details
 ### Game Play
 
-On opening the game, the story is presented along with a host of microwavable food themed characters to choose from. Next the player appears in a room in the microwave, and the fun begins.
+On opening the game, the story is presented along with a host of microwavable food-themed characters to choose from. Next, the player appears in a room in the microwave, and the fun begins.
+
 Each room in the dungeon will have a varied number and types of enemy "waves", and of varying difficulty based on the player's selected difficulty. The objective of the game is to get to the end of the dungeon without dying. There will be multiple rooms for the player to get through, once the player finds the staircase in one of the rooms, the player can advance to the next level.
 
 ### Controls
-WASD as basic movement keys (up, left, down, right respectively). Shift triggers an evade movement where your character will dash forward avoiding any danger in your path. Left clicking will have your character shoot projectiles towards wherever the cursor is. Shooting initially has a cooldown of 1 second. 
+WASD as basic movement keys (up, left, down, right respectively). Shift triggers a special ability (I. e. evade, or railgun). Left clicking will have your character shoot projectiles towards wherever the cursor is. Shooting initially has a cooldown of 1 second. 
 
 ### Save system
-At any point in the game the player will be able to save the game and quit. On starting the game the player will simply click "Load Save" and be able to start where they left off. 
+At any point in the game, the player will be able to save the game and quit. This is made possible by a pause function that opens a menu enabling the user to resume, save, quit to the main menu, or quit to the desktop. On starting the game the player will simply click "Load Save" and be able to start where they left off. 
 
 ### Power ups
-At the end of each wave/level, the player may chose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the players fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
+At the end of each wave/level, the player may choose one of the following powerups: +health (recovers or raises the player's health), +fire-rate(improves the player's fire-rate by cutting the cooldown in half), and +mobility (improves the players base speed and evade)
+
+### Cheats
+In the bottom-right corner, there will be an invisible button that when clicked will enable invisibility. With this in effect, the player will have infinite health.
 
 ### Characters
+
 Different Characters include:
 
 * Hot Pocket
@@ -47,6 +52,8 @@ There will be a few types of enemies to fend off as you move through the dungeon
 
 Over time, depending on the difficulty levels, these enemies will be upgraded with higher stats & attributes
 
+For enemy behavior, melee enemies will constantly approach the player if the player is close enough and inflict damage upon impact. Ranged enemies will try to keep a distance away from the player as it shoots at the player.
+
 ## Levels
 
 ### Difficulty
@@ -65,5 +72,15 @@ This game will be capable of running on a Windows 10 or Windows 11 system. This 
 
 ## Level Designer
 The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles and enemies (which can be dragged and dropped). These player-created levels will be savable and played on their own. On opening the level designer, there will be a tutorial level already built that shows what is possible. 
+
+## Assets
+
+### Images
+
+
+
+### Sound
+
+
 
 ***
