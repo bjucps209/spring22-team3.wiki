@@ -27,8 +27,8 @@ Total Hours: 7
 ## David John Hayes
 | Date | Contribution Description | Hours contributed|
 | :---|:---|:---|
-| 4/7/2022| Added High Score page on wiki and started writing code for high scores| 0.5|
-| 4/8/2022| Added high score code design and unit testing| 4.5|
+| 4/7/2022 | Added High Score page on wiki and started writing code for high scores | 0.5 |
+| 4/8/2022 | Added high score code design and unit testing | 4.5 |
 
 Total Hours: 5
 
@@ -37,10 +37,10 @@ Total Hours: 5
 | Date | Contribution Description | Hours contributed|
 | :---|:---|:---|
 | 4/4/2022| Began writing the documentation for level builder file format| .5|
-| 4/5/2022| Began typing a room class | .5 |
-| 4/6/2022| Started typing a LevelData class| .5|
+| 4/5/2022| Began typing a room class | 0.5 |
+| 4/6/2022| Started typing a LevelData class| 0.5|
 | 4/7/2022| Continued the LevelData class| 3.5|
-| 4/8/2022| Meeting over model classes| .5|
+| 4/8/2022| Meeting over model classes| 0.5|
 | 4/8/2022| Worked on LevelData class and started working on the Level Builder application| 3.5|
 
 Total Hours: 9
