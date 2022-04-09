@@ -75,12 +75,8 @@ The level designer will be in the layout of a pane, with controls beside it. The
 
 ## Assets
 
-### Images
 
 
-
-### Sound
-
-
+[Sound Assets](https://github.com/bjucps209/spring22-team3/tree/main/microwaveDungeon/src/audio)
 
 ***
