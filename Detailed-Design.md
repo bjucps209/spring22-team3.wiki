@@ -10,24 +10,26 @@ To implement a saving function, this game will store its data from the level int
 
 - Current Score
 - Time
-### Level
- - Number of Rooms
-  - For each Room: 
->    - Room id
->    - Room Position X Value
->    - Room Position Y Value
->    - Number of Obstacles
->    - For each Obstacle:
->>   - X Value
->>   - Y Value
->    - Number of Enemies
->    - For each Enemy:
->>   - Enemy id
->>   - X Value
->>   - Y Value
->>   - Health
->>   - Speed
->>   - Damage
+- Number of Levels
+- For each Level:
+> - Number of Rooms
+>  - For each Room: 
+>>    - Room id
+>>    - Room Position X Value
+>>    - Room Position Y Value
+>>    - Number of Obstacles
+>>    - For each Obstacle:
+>>>   - X Value
+>>>   - Y Value
+>>    - Number of Enemies
+>>    - For each Enemy:
+>>>   - Enemy id
+>>>   - X Value
+>>>   - Y Value
+>>>   - Health
+>>>   - Speed
+>>>   - Damage
+>>>   - Size
 ### Player
   - Player Health
   - Player X Value
