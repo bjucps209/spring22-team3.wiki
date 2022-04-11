@@ -66,7 +66,7 @@ NinjaNurse2004|500
 ```
 
 ## Links
-### High Score
+### Scoring
 - [Scores File](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/Scores.java)
 - [ScoreList File](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/ScoreList.java)
 
