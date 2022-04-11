@@ -17,6 +17,10 @@ To implement a saving function, this game will store its data from the level int
 >>    - Room id
 >>    - Room Position X Value
 >>    - Room Position Y Value
+>>    - Stairs? (true/false)
+>>    - If Stairs:
+>>>    - Stairs Position X Value
+>>>    - Stairs Position Y Value
 >>    - Number of Obstacles
 >>    - For each Obstacle:
 >>>   - X Value
