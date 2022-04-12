@@ -39,8 +39,9 @@
 | Optional | Fancy Sound | Edward Taylor | Not Started |
 | Optional | Advanced Enemies | Ryan Kuhn | Not Started |
 | Optional | Interactive Obstacles | Ethan Wood | Not Started |
+| Optional | Tutorial Level | Daniel Hayes | Not Started |
 | Optional | Easter Eggs (Secret Level?) | Daniel Hayes | Not Started |
-| Optional | Unlockable Weapons | Daniel Hayes | Not Started |
+| Optional | Unlockable Weapons | Edward Taylor | Not Started |
 | Optional | Fancier Animations | Edward Taylor | Not Started |
 
 ***
