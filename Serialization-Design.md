@@ -20,12 +20,12 @@ To implement a saving function, this game will store its data from the level int
 >>>   - Y Value
 >>    - Number of Enemies
 >>    - For each Enemy:
->>>   - Enemy id
->>>   - X Value
->>>   - Y Value
 >>>   - Health
 >>>   - Speed
 >>>   - Damage
+>>>   - Enemy id
+>>>   - X Value
+>>>   - Y Value
 >>>   - Size
   - Player Health
   - Player Speed
