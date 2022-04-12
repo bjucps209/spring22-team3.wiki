@@ -12,6 +12,8 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/7/2022| Drew room & title screen + found music| 2|
 | 4/8/2022| Finished core code + finished UML diagram + drew enemies | 5|
 
+Total Hours: 10
+
 ***
 ## Ethan Wood
 | Date | Contribution Description | Hours contributed|
