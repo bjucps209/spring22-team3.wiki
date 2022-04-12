@@ -8,7 +8,6 @@ To implement a saving function, this game will store its data from the level int
 - For each Level:
 > - Number of Rooms
 >  - For each Room: 
->>    - Room id
 >>    - Room Position X Value
 >>    - Room Position Y Value
 >>    - Stairs? (true/false)
