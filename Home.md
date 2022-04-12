@@ -10,10 +10,10 @@
 
 ## Design Documents
 
-[Game Object Model Design](https://github.com/bjucps209/spring22-team3/wiki/Detailed-Design#game-object-model-design) <br>
-[Serialization Design](https://github.com/bjucps209/spring22-team3/wiki/Detailed-Design#serialization-design) <br>
-[High Scores Design](https://github.com/bjucps209/spring22-team3/wiki/Detailed-Design#high-scores-design) <br>
-[Level Builder Design](https://github.com/bjucps209/spring22-team3/wiki/Detailed-Design#level-builder-design) <be>
+[Game Object Model Design](https://github.com/bjucps209/spring22-team3/wiki/Game-Object-Model-Design) <br>
+[Serialization Design](https://github.com/bjucps209/spring22-team3/wiki/Serialization-Design) <br>
+[High Scores Design](https://github.com/bjucps209/spring22-team3/wiki/High-Scores-Design) <br>
+[Level Builder Design](https://github.com/bjucps209/spring22-team3/wiki/Level-Builder-Design) <be>
 
 ***
 
