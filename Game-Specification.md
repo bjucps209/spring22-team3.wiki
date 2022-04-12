@@ -86,7 +86,7 @@ The level designer will be in the layout of a pane, with controls beside it. The
 
 ### Enemies
 
-![alt text](https://github.com/bjucps209/spring22-team3/wiki/Game-Object-Model-Design)
+![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/microwave.gif)
 
 ### Backround/Obstacle/Staircase
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/room.png) <br>
