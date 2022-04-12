@@ -22,8 +22,8 @@
 | :---|:---|:---|:---|
 | Required | Obstacles | Edward Taylor | In Progress |
 | Optional | Character/Enemy Animation | Edward Taylor | Not Started |
-| Optional | Multiple Enemy Types |  | Not Started |
-| Required | Power-Ups |  | Not Started |
+| Optional | Multiple Enemy Types | Ethan Wood | Not Started |
+| Required | Power-Ups | Ethan Wood | Not Started |
 | Required | Basic Sound |  | Not Started |
 | Optional | Tutorial Level | Daniel Hayes | Not Started |
 | Required | Updated Level Builder | Ryan Kuhn | Not Started |
@@ -35,12 +35,12 @@
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
 | Optional | Character Special Abilities | Ethan Wood | Not Started |
-| Optional | Fancy Sound |  | Not Started |
-| Optional | Advanced Enemies |  | Not Started |
-| Optional | Interactive Obstacles |  | Not Started |
-| Optional | Easter Eggs (Secret Level?) |  | Not Started |
-| Optional | Unlockable Weapons |  | Not Started |
-| Optional | Fancier Animations |  | Not Started |
+| Optional | Fancy Sound | Edward Taylor | Not Started |
+| Optional | Advanced Enemies | Ryan Kuhn | Not Started |
+| Optional | Interactive Obstacles | Ethan Wood | Not Started |
+| Optional | Easter Eggs (Secret Level?) | Daniel Hayes | Not Started |
+| Optional | Unlockable Weapons | Daniel Hayes | Not Started |
+| Optional | Fancier Animations | Edward Taylor | Not Started |
 
 ***
 
