@@ -5,14 +5,12 @@
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
 | Required | Functional Title Screen | Daniel Hayes | In Progress |
-| Required | Help/Controls Screen | Daniel Hayes | Not Started |
 | Required | High Score Screen | Daniel Hayes | Not Started |
-| Required | About Screen | Daniel Hayes | Not Started |
-| Required | Functioning Basic Enemy | Edward Taylor | In Progress |
+| Required | Enemy Movement | Edward Taylor | In Progress |
 | Required | Character Movement | Edward Taylor | Not Started |
 | Required | Basic Character Ranged Attack | Edward Taylor | Not Started |
-| Required | Basic Level Builder | Ryan Kuhn | In Progress |
-| Required | Ability to Save and Load Games (1 Slot) | Ethan Wood | In Progress |
+| Required | Simple Functional Level Builder | Ryan Kuhn | In Progress |
+| Required | Serialization implemented and passing unit tests | Ethan Wood | In Progress |
 
 ***
 
@@ -20,11 +18,14 @@
 
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
+| Required | Help/Controls Screen | Daniel Hayes | Not Started |
+| Required | About Screen | Daniel Hayes | Not Started |
 | Required | Obstacles | Edward Taylor | In Progress |
 | Optional | Character/Enemy Animation | Edward Taylor | Not Started |
+| Required | Enemy Attacks | Edward Taylor | In Progress |
 | Optional | Multiple Enemy Types | Ethan Wood | Not Started |
 | Required | Power-Ups | Ethan Wood | Not Started |
-| Required | Basic Sound |  | Not Started |
+| Required | Basic Sound | Ryan Kuhn | Not Started |
 | Optional | Tutorial Level | Daniel Hayes | Not Started |
 | Required | Updated Level Builder | Ryan Kuhn | Not Started |
 
