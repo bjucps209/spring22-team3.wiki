@@ -50,4 +50,9 @@ When the game is loaded, the load function will read each individual line by usi
 
 [Basic Serialization Unit Test](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/SerializationUnitTest.java)
 
+### Design Review
+4/11/2022 - 8:30-8:45 PM Ryan Kuhn
+- Format and Save methods look good
+- Implement Load method and work on Unit Test.
+
 ***
