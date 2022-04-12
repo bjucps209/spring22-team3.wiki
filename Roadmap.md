@@ -3,7 +3,7 @@
 ## Alpha
 
 | Feature Type | Feature Name | Designation | Status |
-| :---|:---|:---|
+| :---|:---|:---|:---|
 | Required | Functional Title Screen | Daniel Hayes | In Progress |
 | Required | Help/Controls Screen | Daniel Hayes | Not Started |
 | Required | High Score Screen | Daniel Hayes | Not Started |
@@ -19,7 +19,7 @@
 ## Beta
 
 | Feature Type | Feature Name | Designation | Status |
-| :---|:---|:---|
+| :---|:---|:---|:---|
 | Required | Obstacles | Edward Taylor | In Progress |
 | Optional | Character/Enemy Animation | Edward Taylor | Not Started |
 | Optional | Multiple Enemy Types |  | Not Started |
@@ -33,7 +33,7 @@
 ## Release Candidate
 
 | Feature Type | Feature Name | Designation | Status |
-| :---|:---|:---|
+| :---|:---|:---|:---|
 | Optional | Character Special Abilities | Ethan Wood | Not Started |
 | Optional | Fancy Sound |  | Not Started |
 | Optional | Advanced Enemies |  | Not Started |
