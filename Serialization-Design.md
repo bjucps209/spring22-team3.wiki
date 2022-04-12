@@ -37,7 +37,7 @@ To implement a saving function, this game will store its data from the level int
   - Player Room Coordinate Y
   - Player Floor
 
-Note: Each element or value will be separated by an indent.
+Note: Each element is written using DataOutputStream.writeType(), reading is done with DataInputStream.readType()
 
 ## About Design
 
