@@ -4,7 +4,6 @@ To implement a saving function, this game will store its data from the level int
 
 - Current Score
 - Time
-- Difficulty
 - Number of Levels
 - For each Level:
 > - Number of Rooms
