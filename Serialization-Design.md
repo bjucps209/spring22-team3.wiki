@@ -29,9 +29,11 @@ To implement a saving function, this game will store its data from the level int
 >>>   - Damage
 >>>   - Size
   - Player Health
+  - Player Speed
+  - Player Damage
+  - Player Id
   - Player X Value
   - Player Y Value
-  - Player Damage
   - Player Room Coordinate X
   - Player Room Coordinate Y
   - Player Floor
