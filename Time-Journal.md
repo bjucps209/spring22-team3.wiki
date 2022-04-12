@@ -20,9 +20,9 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/6/2022| Completed rough documentation for Serialization Design| 0.5|
 | 4/7/2022| Worked on and finished RoadMap and updated Serialization | 1.5|
 | 4/8/2022| Updated RoadMap, Homepage, Serialization Design, Game Spec, and created Unit Test | 4|
-| 4/11/2022| Added functionality to save methods | 1|
+| 4/11/2022| Added functionality to save methods + updated documentation | 2|
 
-Total Hours: 8
+Total Hours: 9
 
 ***
 ## David John Hayes
