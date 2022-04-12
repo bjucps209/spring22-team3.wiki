@@ -45,8 +45,9 @@ Total Hours: 5
 | 4/7/2022| Continued the LevelData class| 3.5|
 | 4/8/2022| Meeting over model classes| 0.5|
 | 4/8/2022| Worked on LevelData class and started working on the Level Builder application| 3.5|
+| 4/11/2022| Worked on Level Builder and LevelData save method| 6|
 
-Total Hours: 9
+Total Hours: 15
 
 ***
 
