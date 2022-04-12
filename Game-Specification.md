@@ -82,7 +82,11 @@ The level designer will be in the layout of a pane, with controls beside it. The
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/Legendary%20hotpocket.png) <br>
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pizza.png) <br>
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pixil-frame-0%20(3).png) <br>
-![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pixil-frame-0%20(4).png) <br>
+![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/pixil-frame-0%20(4).png) <be>
+
+### Enemies
+
+![alt text](https://github.com/bjucps209/spring22-team3/wiki/Game-Object-Model-Design)
 
 ### Backround/Obstacle/Staircase
 ![alt text](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/imgs/room.png) <br>
