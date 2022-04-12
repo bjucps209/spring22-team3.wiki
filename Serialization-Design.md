@@ -49,6 +49,18 @@ When the game is loaded, the load function will read each individual line by usi
 
 [Sample Save File](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/Saves/SampleSave.txt)
 
+### Code
+
+[Game.java with implemented Save & Load Methods](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/Game.java)
+
+> [Level.java with implemented Save & Load Methods](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/Level.java)
+
+>> [room.java with implemented Save & Load Methods](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/room.java)
+
+> [player.java with implemented Save & Load Methods](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/player.java)
+
+*Note: Every relevant object(staircase, obstacle, and enemy) has its own saving method.
+
 [Basic Serialization Unit Test](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/SerializationUnitTest.java)
 
 ### Design Review
