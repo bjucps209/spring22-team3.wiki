@@ -23,9 +23,9 @@ Total Hours: 10
 | 4/7/2022| Worked on and finished RoadMap and updated Serialization | 1.5|
 | 4/8/2022| Updated RoadMap, Homepage, Serialization Design, Game Spec, and created Unit Test | 4|
 | 4/11/2022| Added functionality to save/load methods + updated documentation | 7|
-| 4/12/2022| Worked on load/save methods & Unit test | 1|
+| 4/12/2022| Worked on load/save methods & Unit test | 3|
 
-Total Hours: 15
+Total Hours: 17
 
 ***
 ## David John Hayes
