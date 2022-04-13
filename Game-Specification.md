@@ -76,6 +76,11 @@ This game will be capable of running on a Windows 10 or Windows 11 system. This 
 ## Level Designer
 The level designer will be in the layout of a pane, with controls beside it. The controls can be used to spawn obstacles and enemies (which can be dragged and dropped). These player-created levels will be savable and played on their own. On opening the level designer, there will be a tutorial level already built that shows what is possible. 
 
+
+## UML Diagram for classes
+
+![Screenshot (41)](https://user-images.githubusercontent.com/89662943/163099479-40c846c2-60b6-42c0-9cdf-68c47b62ce66.png)
+
 ## Assets
 
 ### Title Screen
