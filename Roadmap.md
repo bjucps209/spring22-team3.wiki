@@ -8,7 +8,7 @@
 | Required | High Score Screen | Daniel Hayes | Not Started |
 | Required | Enemy Movement | Edward Taylor | In Progress |
 | Required | Character Movement | Edward Taylor | Not Started |
-| Required | Basic Character Ranged Attack | Edward Taylor | Not Started |
+| Required | Basic Character Ranged Attack (No collision detection) | Edward Taylor | Not Started |
 | Required | Simple Functional Level Builder | Ryan Kuhn | In Progress |
 | Required | Serialization implemented and passing unit tests | Ethan Wood | In Progress |
 
