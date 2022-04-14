@@ -24,8 +24,9 @@ Total Hours: 10
 | 4/8/2022| Updated RoadMap, Homepage, Serialization Design, Game Spec, and created Unit Test | 4|
 | 4/11/2022| Added functionality to save/load methods + updated documentation | 7|
 | 4/12/2022| Worked on load/save methods & Unit test | 3|
+| 4/14/2022| Worked on ^ and fixed methods in room.java | 2|
 
-Total Hours: 17
+Total Hours: 19
 
 ***
 ## David John Hayes
