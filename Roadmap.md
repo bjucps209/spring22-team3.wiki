@@ -26,7 +26,7 @@
 | Optional | Multiple Enemy Types | Ethan Wood | Not Started |
 | Required | Power-Ups | Ethan Wood | Not Started |
 | Required | Basic Sound | Ryan Kuhn | Not Started |
-| Optional | Tutorial Level | Daniel Hayes | Not Started |
+| Optional | Tutorial Level | David John Hayes | Not Started |
 | Required | Updated Level Builder | Ryan Kuhn | Not Started |
 
 ***
