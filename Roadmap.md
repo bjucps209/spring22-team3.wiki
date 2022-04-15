@@ -4,8 +4,8 @@
 
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
-| Required | Functional Title Screen | Daniel Hayes | In Progress |
-| Required | High Score Screen | Daniel Hayes | Not Started |
+| Required | Functional Title Screen | David John Hayes | In Progress |
+| Required | High Score Screen | David John Hayes | Not Started |
 | Required | Enemy Movement | Edward Taylor | In Progress |
 | Required | Character Movement | Edward Taylor | Not Started |
 | Required | Basic Character Ranged Attack | Edward Taylor | Not Started |
@@ -18,8 +18,8 @@
 
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
-| Required | Help/Controls Screen | Daniel Hayes | Not Started |
-| Required | About Screen | Daniel Hayes | Not Started |
+| Required | Help/Controls Screen | David John Hayes | Not Started |
+| Required | About Screen | David John Hayes | Not Started |
 | Required | Obstacles | Edward Taylor | In Progress |
 | Optional | Character/Enemy Animation | Edward Taylor | Not Started |
 | Required | Enemy Attacks | Edward Taylor | In Progress |
@@ -39,8 +39,8 @@
 | Optional | Fancy Sound | Edward Taylor | Not Started |
 | Optional | Advanced Enemies | Ryan Kuhn | Not Started |
 | Optional | Interactive Obstacles | Ethan Wood | Not Started |
-| Optional | Tutorial Level | Daniel Hayes | Not Started |
-| Optional | Easter Eggs (Secret Level?) | Daniel Hayes | Not Started |
+| Optional | Tutorial Level | David John Hayes | Not Started |
+| Optional | Easter Eggs (Secret Level?) | David John Hayes | Not Started |
 | Optional | Unlockable Weapons | Edward Taylor | Not Started |
 | Optional | Fancier Animations | Edward Taylor | Not Started |
 
@@ -50,6 +50,6 @@
 * Edward Taylor - Core Gameplay
 * Ryan Kuhn - Level Builder
 * Ethan Wood - Serialization
-* Daniel Hayes - Auxiliary Screens
+* David John Hayes - Auxiliary Screens
 
 ***
