@@ -2,6 +2,8 @@
 
 To implement a saving function, this game will store its data from the level into a text file using the following format:
 
+- Character
+- Difficulty
 - Current Score
 - Time
 - Number of Levels
