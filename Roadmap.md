@@ -5,7 +5,7 @@
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
 | Required | Functional Title Screen | David John Hayes | In Progress |
-| Required | High Score Screen | David John Hayes | Not Started |
+| Required | High Score Screen | David John Hayes | Completed |
 | Required | Enemy Movement | Edward Taylor | In Progress |
 | Required | Character Movement | Edward Taylor | Completed |
 | Required | Basic Character Attack | Edward Taylor | Not Started |
