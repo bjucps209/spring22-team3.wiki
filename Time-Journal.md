@@ -37,11 +37,11 @@ Total Hours: 24
 | 4/7/2022 | Added High Score page on wiki and started writing code for high scores | 0.5 |
 | 4/8/2022 | Added high score code design and unit testing | 4.5 |
 | 4/14/2022 | Began implementation of scoring save/load features | 1 |
-| 4/15/2022 | Completed implementation of scoring save/load features | 4 |
-| 4/16/2022 | Created a functioning High Score window and formatting | 6 |
+| 4/15/2022 | Completed implementation of scoring save/load features | 6 |
+| 4/16/2022 | Created a functioning High Score window and formatting | 4 |
 
 
-Total Hours: 12
+Total Hours: 16
 
 ***
 ## Ryan Kuhn
