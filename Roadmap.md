@@ -8,7 +8,7 @@
 | Required | High Score Screen | David John Hayes | Completed |
 | Required | Enemy Movement | Edward Taylor | In Progress |
 | Required | Character Movement | Edward Taylor | Completed |
-| Required | Basic Character Attack | Edward Taylor | Not Started |
+| Required | Basic Character Attack | Edward Taylor | Completed |
 | Required | Simple Functional Level Builder | Ryan Kuhn | Completed |
 | Required | Functional Pause Menu | Ethan Wood | Completed |
 | Required | Serialization implemented and passing unit tests | Ethan Wood | In Progress |
