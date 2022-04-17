@@ -10,9 +10,14 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/5/2022| Added core game classes + instance variables| 1|
 | 4/6/2022| Drew characters + drew UML diagram | 2|
 | 4/7/2022| Drew room & title screen + found music| 2|
-| 4/8/2022| Finished core code + finished UML diagram + drew enemies | 5|
+| 4/8/2022| updated core code + finished UML diagram + drew enemies | 5|
+| 4/12/2022| updated core code | 4|
+| 4/13/2022| Game Window visuals + character selection| 3|
+| 4/14/2022| Enemy generation + other core modifications| 6|
+| 4/15/2022| Character Movement | 4|
+| 4/16/2022| Projectile animation + enemy movement | 3|
 
-Total Hours: 10
+Total Hours: 30
 
 ***
 ## Ethan Wood
