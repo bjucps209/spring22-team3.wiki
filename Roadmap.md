@@ -9,7 +9,8 @@
 | Required | Enemy Movement | Edward Taylor | In Progress |
 | Required | Character Movement | Edward Taylor | Completed |
 | Required | Basic Character Attack | Edward Taylor | Not Started |
-| Required | Simple Functional Level Builder | Ryan Kuhn | In Progress |
+| Required | Simple Functional Level Builder | Ryan Kuhn | Completed |
+| Required | Functional Pause Menu | Ethan Wood | Completed |
 | Required | Serialization implemented and passing unit tests | Ethan Wood | In Progress |
 
 ***
@@ -19,7 +20,7 @@
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
 | Required | Help/Controls Screen | David John Hayes | Not Started |
-| Required | About Screen | David John Hayes | Not Started |
+| Required | About Screen | David John Hayes | In Progress |
 | Required | Obstacles | Edward Taylor | In Progress |
 | Optional | Character/Enemy Animation | Edward Taylor | Not Started |
 | Required | Enemy Attacks | Edward Taylor | Not Started |
