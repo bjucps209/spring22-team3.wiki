@@ -26,9 +26,9 @@ Total Hours: 10
 | 4/12/2022| Worked on load/save methods & Unit test | 3|
 | 4/14/2022| Worked on ^ and fixed methods in room.java | 2|
 | 4/15/2022| Worked on Entity classes, game window, and save/load implementation | 3|
-| 4/16/2022| Reorganized + updated save/load according to changes in Game.java and worked on Alpha submission | 2|
+| 4/16/2022| Reorganized + updated save/load according to changes in Game.java and worked on Alpha submission | 3|
 
-Total Hours: 24
+Total Hours: 25
 
 ***
 ## David John Hayes
