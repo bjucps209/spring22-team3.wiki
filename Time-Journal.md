@@ -32,12 +32,14 @@ Total Hours: 24
 
 ***
 ## David John Hayes
-| Date | Contribution Description | Hours contributed|
+| Date | Contribution Description | Hours contributed |
 | :---|:---|:---|
 | 4/7/2022 | Added High Score page on wiki and started writing code for high scores | 0.5 |
 | 4/8/2022 | Added high score code design and unit testing | 4.5 |
+| 4/14/2022 | Began implementation of scoring save/load features | 1 |
+| 4/16/2022 | Completed implementation of scoring save/load features | 6 |
 
-Total Hours: 5
+Total Hours: 12
 
 ***
 ## Ryan Kuhn
