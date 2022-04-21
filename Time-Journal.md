@@ -61,8 +61,10 @@ Total Hours: 16
 | 4/8/2022| Worked on LevelData class and started working on the Level Builder application| 3.5|
 | 4/11/2022| Worked on Level Builder and LevelData save method| 6|
 | 4/16/2022| Worked on basic LevelBuider | 5 |
+| 4/19/2022 | Worked on updated LeveBuilder | 4|
+| 4/20/2022 | Worked on removing code duplication in the Level builder | 5 |
 
-Total Hours: 20
+Total Hours: 29
 
 ***
 
