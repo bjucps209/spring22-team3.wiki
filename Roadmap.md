@@ -28,7 +28,7 @@
 | Required | Power-Ups | Ethan Wood | Not Started |
 | Required | Basic Sound | Ryan Kuhn | Not Started |
 | Optional | Tutorial Level | David John Hayes | Not Started |
-| Required | Updated Level Builder | Ryan Kuhn | Not Started |
+| Required | Updated Level Builder | Ryan Kuhn | In Progress |
 
 ***
 
