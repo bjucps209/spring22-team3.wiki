@@ -19,7 +19,7 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/18/2022| collision detection | 1|
 | 4/21/2022| Projectile animation + Enemy pursuit mechanic | 3|
 
-Total Hours: 30
+Total Hours: 34
 
 ***
 ## Ethan Wood
