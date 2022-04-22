@@ -6,7 +6,7 @@
 | :---|:---|:---|:---|
 | Required | Functional Title Screen | David John Hayes | Completed |
 | Required | High Score Screen | David John Hayes | Completed |
-| Required | Enemy Movement | Edward Taylor | In Progress |
+| Required | Enemy Movement | Edward Taylor | Completed |
 | Required | Character Movement | Edward Taylor | Completed |
 | Required | Basic Character Attack | Edward Taylor | Completed |
 | Required | Simple Functional Level Builder | Ryan Kuhn | Completed |
@@ -22,8 +22,8 @@
 | Required | Help/Controls Screen | David John Hayes | Not Started |
 | Required | About Screen | David John Hayes | In Progress |
 | Required | Obstacles | Edward Taylor | In Progress |
-| Optional | Character/Enemy Animation | Edward Taylor | Not Started |
-| Required | Enemy Attacks | Edward Taylor | Not Started |
+| Optional | Character/Enemy Animation | Edward Taylor | In Progress |
+| Required | Enemy Attacks | Edward Taylor | In Progress |
 | Optional | Multiple Enemy Types | Ethan Wood | Not Started |
 | Required | Power-Ups | Ethan Wood | Not Started |
 | Required | Basic Sound | Ryan Kuhn | Not Started |
