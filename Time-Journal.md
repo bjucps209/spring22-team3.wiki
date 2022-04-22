@@ -16,6 +16,8 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/14/2022| Enemy generation + other core modifications| 6|
 | 4/15/2022| Character Movement | 4|
 | 4/16/2022| Projectile animation + enemy movement | 3|
+| 4/18/2022| collision detection | 1|
+| 4/21/2022| Projectile animation + Enemy pursuit mechanic | 3|
 
 Total Hours: 30
 
