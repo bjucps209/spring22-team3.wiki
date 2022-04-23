@@ -37,7 +37,7 @@
 
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
-| Optional | Character Special Abilities | Ethan Wood | Not Started |
+| Optional | Character Special Abilities | Ethan Wood | In Progress |
 | Optional | Fancy Sound | Edward Taylor | Not Started |
 | Optional | Advanced Enemies | Ryan Kuhn | Not Started |
 | Optional | Interactive Obstacles | Ethan Wood | Not Started |
