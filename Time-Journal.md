@@ -35,8 +35,9 @@ Total Hours: 34
 | 4/15/2022| Worked on Entity classes, game window, and save/load implementation | 3|
 | 4/16/2022| Reorganized + updated save/load according to changes in Game.java and worked on Alpha submission | 4|
 | 4/20/2022| Reworked save/load and added pausing functionality | 3|
+| 4/22/2022| Worked on game collision, Esc key input, and dash ability | 4|
 
-Total Hours: 29
+Total Hours: 33
 
 ***
 ## David John Hayes
