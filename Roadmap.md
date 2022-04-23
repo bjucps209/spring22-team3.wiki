@@ -11,7 +11,7 @@
 | Required | Basic Character Attack | Edward Taylor | Completed |
 | Required | Simple Functional Level Builder | Ryan Kuhn | Completed |
 | Required | Functional Pause Menu | Ethan Wood | Completed |
-| Required | Serialization implemented and passing unit tests | Ethan Wood | In Progress |
+| Required | Serialization implemented and passing unit tests | Ethan Wood | Completed |
 
 ***
 
@@ -29,6 +29,7 @@
 | Required | Basic Sound | Ryan Kuhn | Not Started |
 | Optional | Tutorial Level | David John Hayes | Not Started |
 | Required | Updated Level Builder | Ryan Kuhn | In Progress |
+| Required | Bullet Collision | Ethan Wood | In Progress |
 
 ***
 
