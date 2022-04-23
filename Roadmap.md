@@ -19,8 +19,8 @@
 
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
-| Required | Help/Controls Screen | David John Hayes | Not Started |
-| Required | About Screen | David John Hayes | In Progress |
+| Required | Help/Controls Screen | David John Hayes | Completed |
+| Required | About Screen | David John Hayes | Completed |
 | Required | Obstacles | Edward Taylor | In Progress |
 | Optional | Character/Enemy Animation | Edward Taylor | In Progress |
 | Required | Enemy Attacks | Edward Taylor | In Progress |
