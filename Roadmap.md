@@ -21,9 +21,9 @@
 | :---|:---|:---|:---|
 | Required | Help/Controls Screen | David John Hayes | Completed |
 | Required | About Screen | David John Hayes | Completed |
-| Required | Obstacles | Edward Taylor | In Progress |
-| Optional | Character/Enemy Animation | Edward Taylor | In Progress |
-| Required | Enemy Attacks | Edward Taylor | In Progress |
+| Required | Enemy attacks | Edward Taylor | In Progress |
+| Optional | Character/Enemy Animation | Edward Taylor | Completed |
+| Required | Doors | Edward Taylor | Completed |
 | Optional | Multiple Enemy Types | Ethan Wood | Not Started |
 | Required | Power-Ups | Ethan Wood | Not Started |
 | Required | Basic Sound | Ryan Kuhn | Not Started |
