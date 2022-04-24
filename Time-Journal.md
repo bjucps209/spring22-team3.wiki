@@ -36,8 +36,9 @@ Total Hours: 34
 | 4/16/2022| Reorganized + updated save/load according to changes in Game.java and worked on Alpha submission | 4|
 | 4/20/2022| Reworked save/load and added pausing functionality | 3|
 | 4/22/2022| Worked on game collision, Esc key input, and dash ability | 4|
+| 4/22/2022| Debugged game mechanics, added sound, cooldowns, img flipping, and worked on beta documentation | 5|
 
-Total Hours: 33
+Total Hours: 38
 
 ***
 ## David John Hayes
