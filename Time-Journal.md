@@ -49,9 +49,11 @@ Total Hours: 39
 | 4/14/2022 | Began implementation of scoring save/load features | 1 |
 | 4/15/2022 | Completed implementation of scoring save/load features | 6 |
 | 4/16/2022 | Created a functioning High Score window and formatting | 4 |
+| 4/21/2022 | Made a help page & did some GUI styling | 4 |
+| 4/22/2022 | Made the About page and did some more minor GUI styling | 2 |
+| 4/23/2022 | Updated some things on the wiki | 1 |
 
-
-Total Hours: 16
+Total Hours: 23
 
 ***
 ## Ryan Kuhn
