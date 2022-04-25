@@ -38,7 +38,7 @@ Total Hours: 40
 | 4/16/2022| Reorganized + updated save/load according to changes in Game.java and worked on Alpha submission | 4|
 | 4/20/2022| Reworked save/load and added pausing functionality | 3|
 | 4/22/2022| Worked on game collision, Esc key input, and dash ability | 4|
-| 4/22/2022| Debugged game mechanics, added sound, cooldowns, img flipping, worked on title & char screens, and worked on beta documentation | 6|
+| 4/23/2022| Debugged game mechanics, added sound, cooldowns, img flipping, worked on title & char screens, and worked on beta documentation | 6|
 | 4/24/2022| Improved game UI and added shield ability | 3|
 
 Total Hours: 42
