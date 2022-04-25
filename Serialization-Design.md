@@ -35,6 +35,8 @@ To implement a saving function, this game will store its data from the level int
   - Player Id
   - Player X Value
   - Player Y Value
+  - Player Shield
+  - Player FireCooldown
   - Player Room Coordinate X
   - Player Room Coordinate Y
   - Player Floor
