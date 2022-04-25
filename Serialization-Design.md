@@ -43,9 +43,9 @@ Note: Each element is written using DataOutputStream.writeType(), reading is don
 
 ## About Design
 
-When the game saves, each object(i.e. enemy) will have its own save method that receives a DataOutputStream to output its data into the save file. The save methods will be set up like a chain. When the save button is pressed, the current score and time will be saved, and then the level's save method will be called. That save method will then output the number of rooms and call the save function of each room. Each room will then save each enemy or obstacle. Finally, the player's data will be saved. 
+When the game saves, each object(i.e. enemy) will have its own save method that receives a PrintWriter to output its data into the save file. The save methods will be set up like a chain. When the save button is pressed, the current score and time will be saved, and then the level's save method will be called. That save method will then output the number of rooms and call the save function of each room. Each room will then save each enemy or obstacle. Finally, the player's data will be saved. 
 
-When the game is loaded, the load function will read each individual line by using the readInt/readUTF methods. Using each line, the load method will build the level starting with each room and its enemies. 
+When the game is loaded, the load function will read each individual line by using a BufferedReader to read each line. Using each line, the load method will build the level starting with each room and its enemies. 
 
 ## Links
 
