@@ -25,7 +25,7 @@
 | Optional | Character/Enemy Animation | Edward Taylor | Completed |
 | Required | Doors | Edward Taylor | Completed |
 | Optional | Multiple Enemy Types | Ethan Wood | In Progress |
-| Required | Power-Ups | Ethan Wood | Not Started |
+| Required | Power-Ups | Ethan Wood | Completed |
 | Required | Basic Sound | Ethan Wood | Completed |
 | Optional | Tutorial Level | David John Hayes | Not Started |
 | Required | Updated Level Builder | Ryan Kuhn | Completed |
