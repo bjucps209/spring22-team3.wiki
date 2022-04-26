@@ -40,8 +40,9 @@ Total Hours: 40
 | 4/22/2022| Worked on game collision, Esc key input, and dash ability | 4|
 | 4/23/2022| Debugged game mechanics, added sound, cooldowns, img flipping, worked on title & char screens, and worked on beta documentation | 6|
 | 4/24/2022| Improved game UI and added shield ability | 3|
+| 4/25/2022| Added power-ups and fixed bullet collision | 1|
 
-Total Hours: 42
+Total Hours: 43
 
 ***
 ## David John Hayes
