@@ -48,7 +48,7 @@ Total Hours: 43
 ## David John Hayes
 | Date | Contribution Description | Hours contributed |
 | :---|:---|:---|
-| 4/7/2022 | Added High Score page on wiki and started writing code for high scores | 0.5 |
+| 4/7/2022 | Added High Score page on the wiki and started writing code for high scores | 0.5 |
 | 4/8/2022 | Added high score code design and unit testing | 4.5 |
 | 4/14/2022 | Began implementation of scoring save/load features | 1 |
 | 4/15/2022 | Completed implementation of scoring save/load features | 6 |
@@ -56,8 +56,10 @@ Total Hours: 43
 | 4/21/2022 | Made a help page & did some GUI styling | 4 |
 | 4/22/2022 | Made the About page and did some more minor GUI styling | 2 |
 | 4/23/2022 | Updated some things on the wiki | 1 |
+| 4/24/2022 | Began working on implementing score into the gameplay | 1 |
+| 4/25/2022 | Bug fixes | 1 |
 
-Total Hours: 23
+Total Hours: 25
 
 ***
 ## Ryan Kuhn
