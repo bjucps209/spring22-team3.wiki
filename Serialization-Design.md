@@ -72,7 +72,7 @@ When the game is loaded, the load function will read each individual line by usi
 
 > [player.java with implemented Save & Load Methods](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/model/player.java)
 
-*Note: Every relevant object(staircase, obstacle, and enemy) has its own saving method.
+*Note: Every relevant object(staircase, door, obstacle, and enemy) has its own saving method.
 
 [Basic Serialization Unit Test](https://github.com/bjucps209/spring22-team3/blob/main/microwaveDungeon/src/SerializationUnitTest.java)
 
