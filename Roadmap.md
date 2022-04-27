@@ -21,7 +21,7 @@
 | :---|:---|:---|:---|
 | Required | Help/Controls Screen | David John Hayes | Completed |
 | Required | About Screen | David John Hayes | Completed |
-| Required | Enemy attacks | Edward Taylor | In Progress |
+| Required | Enemy attacks | Edward Taylor | Completed |
 | Optional | Character/Enemy Animation | Edward Taylor | Completed |
 | Required | Doors | Edward Taylor | Completed |
 | Optional | Multiple Enemy Types | Ethan Wood | In Progress |
@@ -36,8 +36,8 @@
 
 | Feature Type | Feature Name | Designation | Status |
 | :---|:---|:---|:---|
-| Optional | Character Special Abilities | Ethan Wood | In Progress |
-| Optional | Fancy Sound | Edward Taylor | Not Started |
+| Optional | Character Special Abilities | Ethan Wood | Completed |
+| Optional | Fancy Sound | Ethan Wood | In Progress |
 | Optional | Advanced Enemies | Ryan Kuhn | Not Started |
 | Optional | Interactive Obstacles | Ethan Wood | Not Started |
 | Optional | Tutorial Level | David John Hayes | Not Started |
