@@ -57,9 +57,10 @@ Total Hours: 43
 | 4/22/2022 | Made the About page and did some more minor GUI styling | 2 |
 | 4/23/2022 | Updated some things on the wiki | 1 |
 | 4/24/2022 | Began working on implementing score into the gameplay | 1 |
-| 4/25/2022 | Bug fixes | 1 |
+| 4/25/2022 | Minor bug fixes | 1.5 |
+| 4/26/2022 | More styling and CSS modifications | 2.5 |
 
-Total Hours: 25
+Total Hours: 28
 
 ***
 ## Ryan Kuhn
