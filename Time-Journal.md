@@ -78,8 +78,10 @@ Total Hours: 28
 | 4/19/2022 | Worked on updated LeveBuilder | 4|
 | 4/20/2022 | Worked on removing code duplication in the LevelBuilder | 5 |
 | 4/21/2022 | Worked on adding more features in the LevelBuilder | 4.5|
+| 4/22/2022 | Worked on player movement| .5 |
+| 4/27/2022 | Made header, class, and method comments | 2.5|
 
-Total Hours: 33.5
+Total Hours: 36.5
 
 ***
 
