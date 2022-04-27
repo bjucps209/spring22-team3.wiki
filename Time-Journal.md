@@ -22,7 +22,7 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/23/2022| Doors full implemented + Death mechanic + Health loss full implemented | 6|
 
 
-Total Hours: 40
+Total Hours: 46
 
 ***
 ## Ethan Wood
