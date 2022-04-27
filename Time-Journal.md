@@ -41,8 +41,9 @@ Total Hours: 40
 | 4/23/2022| Debugged game mechanics, added sound, cooldowns, img flipping, worked on title & char screens, and worked on beta documentation | 6|
 | 4/24/2022| Improved game UI and added shield ability | 3|
 | 4/25/2022| Added power-ups and fixed bullet collision | 1|
+| 4/26/2022| Added railgun and homing missile ability | 4|
 
-Total Hours: 43
+Total Hours: 47
 
 ***
 ## David John Hayes
