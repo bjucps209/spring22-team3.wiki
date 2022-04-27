@@ -4,6 +4,7 @@ To implement a saving function, this game will store its data from the level int
 
 - Character
 - Difficulty
+- User-name
 - Current Score
 - Time
 - Number of Levels
@@ -16,6 +17,11 @@ To implement a saving function, this game will store its data from the level int
 >>    - If Stairs:
 >>>    - Stairs Position X Value
 >>>    - Stairs Position Y Value
+>>    - Number of Doors
+>>    - For each Door:
+>>>    - Direction
+>>>    - X Value
+>>>    - Y Value
 >>    - Number of Obstacles
 >>    - For each Obstacle:
 >>>   - X Value
