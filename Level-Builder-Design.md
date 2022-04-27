@@ -2,8 +2,8 @@
 The Level Builder is going to have the main screen in the middle. 
 
 
-On all the sides of the screen, there will be buttons to add a room in that particular direction. The max level size will be 5x5. The user will be able to set the starting room.
-He will be able to place enemies and obstacles in the room that he is currently viewing. He will be able to change speed, health, and damage of the enemy. He will also be able to change the scale of the enemy or obstacle. He will be able to put stairs in any room to go to the next level.
+On the left and right side of the screen, there will be buttons to add a room in that particular direction. The max level size will be 1x5. 
+He will be able to place enemies and obstacles in the room that he is currently viewing. He will be able to change speed, health, and damage of the enemy. He will also be able to change the scale of the enemy or obstacle. He will be able to put stairs in any room to go to the next level. He will be able to load and change a level that was saved to the level directory.
 ### File Format
 The level will be stored in a .txt file. The rooms will have an id with a x and y coordinate. Then under a room will be the entities in that specific room. The end of a room is signaled by an "End" line. The end of a room is signaled by an empty line.
 ```
@@ -40,7 +40,7 @@ End
 ### Design Review
 4/8/2022 - 11:50-12:20 PM Mr. Taylor
 Revisions
-- Load the room using the x and y coordinate (partially complete)
+- Load the room using the x and y coordinate (complete)
 
 
 
