@@ -6,6 +6,9 @@ To implement a saving function, this game will store its data from the level int
 - Difficulty
 - User-name
 - Current Score
+- Power-Up bar Threshold
+- Primary Cooldown
+- Ability Cooldown
 - Time
 - Number of Levels
 - For each Level:
