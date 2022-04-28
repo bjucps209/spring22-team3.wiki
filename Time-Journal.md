@@ -61,8 +61,9 @@ Total Hours: 47
 | 4/24/2022 | Began working on implementing score into the gameplay | 1 |
 | 4/25/2022 | Minor bug fixes | 1.5 |
 | 4/26/2022 | More styling and CSS modifications | 2.5 |
+| 4/27/2022 | Added comments throughout the microwaveDungeon project | 2 |
 
-Total Hours: 28
+Total Hours: 30
 
 ***
 ## Ryan Kuhn
