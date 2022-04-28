@@ -19,8 +19,8 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/18/2022| collision detection | 1|
 | 4/21/2022| Projectile animation + Enemy pursuit mechanic | 3|
 | 4/23/2022| Health mechanic + Doors | 6|
-| 4/23/2022| Doors full implemented + Death mechanic + Health loss full implemented | 6|
-| 4/23/2022| Debugging | 4|
+| 4/26/2022| Doors full implemented + Death mechanic + Health loss full implemented | 6|
+| 4/27/2022| Debugging | 4|
 
 
 Total Hours: 46
