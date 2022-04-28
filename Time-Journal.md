@@ -43,8 +43,9 @@ Total Hours: 46
 | 4/24/2022| Improved game UI and added shield ability | 3|
 | 4/25/2022| Added power-ups and fixed bullet collision | 1.5|
 | 4/26/2022| Added railgun and homing missile ability | 3.5|
+| 4/27/2022| Debugging | 2.5|
 
-Total Hours: 47
+Total Hours: 49.5
 
 ***
 ## David John Hayes
