@@ -23,7 +23,7 @@ Warning: Failing to stay within these limits will result in project grade penalt
 | 4/27/2022| Debugging | 4|
 
 
-Total Hours: 46
+Total Hours: 50
 
 ***
 ## Ethan Wood
